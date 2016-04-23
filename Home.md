@@ -3,11 +3,11 @@
 
 Interactions with an intelligent system have multiple levels:
 1. User would like to make a prediction on a concept, e.g., click-through-rate (CTR). The system needs to know:
-* Raw data, e.g., a piece of Ads and a user
-* Features to be extracted from the raw data, e.g., user's interests, Ads keywords
-* Model and its parameter configuration, e.g., linear model
-* Objective function to specify, e.g., logistic function
-* Labels, positive and negative
+  * Raw data, e.g., a piece of Ads and a user
+  * Features to be extracted from the raw data, e.g., user's interests, Ads keywords
+  * Model and its parameter configuration, e.g., linear model
+  * Objective function to specify, e.g., logistic function
+  * Labels, positive and negative
 2. User would like to interact with system, e.g., click on the Ads provided, or dismiss. The system needs to know:
 * Does the click represent a positive example? And how strong of the representation?
 * Is it a duplicate?
